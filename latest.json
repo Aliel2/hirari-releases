@@ -1,11 +1,11 @@
 {
-  "code": 6,
-  "version": "1.3.0",
-  "file": "hirari-1.3.0.apk",
-  "sha256": "5c2ecf65ec21c394c1ea02a30559fbb959136ad38d83d67c20cece2ba65181a3",
-  "size": 5315458,
+  "code": 7,
+  "version": "1.3.1",
+  "file": "hirari-1.3.1.apk",
+  "sha256": "22dbbb352fff8c53357f1fb269f644e3c5a29227f55eae70d0dda5c84258990e",
+  "size": 5315590,
   "notes": [
-    "Add extension repositories by link",
-    "Turn each source in a repository on or off"
+    "Shows the whole page instead of zooming in",
+    "Clearer messages when a repository link does not work"
   ]
 }
