@@ -1,0 +1,11 @@
+{
+  "code": 5,
+  "version": "1.2.0",
+  "file": "hirari-1.2.0.apk",
+  "sha256": "2d470b56ca40d761b5fcdd1acdac131f37527910653ba82cfe19e5ab0adbaa63",
+  "size": 5314450,
+  "notes": [
+    "Updates now arrive inside the app",
+    "Pages curl like paper and fill the screen"
+  ]
+}
